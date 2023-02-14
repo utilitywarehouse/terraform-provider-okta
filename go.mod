@@ -4,7 +4,7 @@ go 1.12
 
 require (
 	github.com/articulate/oktasdk-go v1.0.1
-	github.com/aws/aws-sdk-go v1.23.16 // indirect
+	github.com/aws/aws-sdk-go v1.34.0 // indirect
 	github.com/beevik/etree v1.1.0 // indirect
 	github.com/bflad/tfproviderlint v0.4.0
 	github.com/client9/misspell v0.3.4
@@ -24,7 +24,6 @@ require (
 	github.com/vmihailenco/msgpack v4.0.4+incompatible // indirect
 	go.opencensus.io v0.22.1 // indirect
 	golang.org/x/crypto v0.0.0-20190829043050-9756ffdc2472 // indirect
-	golang.org/x/net v0.0.0-20190827160401-ba9fcec4b297 // indirect
 	golang.org/x/sys v0.0.0-20190904154756-749cb33beabd // indirect
 	golang.org/x/tools v0.0.0-20190918214516-5a1a30219888 // indirect
 	google.golang.org/api v0.10.0 // indirect
