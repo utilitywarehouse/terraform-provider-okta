@@ -5,7 +5,6 @@ go 1.12
 require (
 	github.com/articulate/oktasdk-go v1.0.1
 	github.com/aws/aws-sdk-go v1.23.16 // indirect
-	github.com/beevik/etree v1.1.0 // indirect
 	github.com/bflad/tfproviderlint v0.4.0
 	github.com/client9/misspell v0.3.4
 	github.com/crewjam/saml v0.0.0-20180831135026-ebc5f787b786
@@ -19,7 +18,7 @@ require (
 	github.com/mattn/go-isatty v0.0.9 // indirect
 	github.com/okta/okta-sdk-golang v0.1.0
 	github.com/peterhellberg/link v1.0.0
-	github.com/russellhaering/goxmldsig v0.0.0-20180430223755-7acd5e4a6ef7 // indirect
+	github.com/russellhaering/goxmldsig v1.1.1 // indirect
 	github.com/ulikunitz/xz v0.5.6 // indirect
 	github.com/vmihailenco/msgpack v4.0.4+incompatible // indirect
 	go.opencensus.io v0.22.1 // indirect
